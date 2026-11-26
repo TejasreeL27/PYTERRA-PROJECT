@@ -43,9 +43,9 @@ resource "aws_security_group" "five" {
 
 # Web Server 1
 resource "aws_instance" "one" {
-  ami                    = "ami-0c230065b91270bc6"
+  ami                    = "ami-0aacbf72109c53c0c"
   instance_type          = "t3.micro"
-  key_name               = "DEVOPS-MULTICLOUD"
+  key_name               = "JUNE-DEVOPS"
   availability_zone      = "us-east-1a"
   vpc_security_group_ids = [aws_security_group.five.id]
 
@@ -64,9 +64,9 @@ EOF
 
 # Web Server 2
 resource "aws_instance" "two" {
-  ami                    = "ami-0c230065b91270bc6"
+  ami                    = "ami-0aacbf72109c53c0c"
   instance_type          = "t3.micro"
-  key_name               = "DEVOPS-MULTICLOUD"
+  key_name               = "JUNE-DEVOPS"
   availability_zone      = "us-east-1b"
   vpc_security_group_ids = [aws_security_group.five.id]
 
